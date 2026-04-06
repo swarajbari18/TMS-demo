@@ -1,0 +1,784 @@
+[
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-0",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 0,
+    "chunk_type": "text",
+    "text": "9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391\nFax:\n916-209-6669\nAfter hour Contact:\nusdev@ultraship.ai",
+    "search_text": "Document type: bill_of_lading\nContent: 9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391\nFax:\n916-209-6669\nAfter hour Contact:\nusdev@ultraship.ai",
+    "page": null,
+    "section_title": null,
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-1",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 1,
+    "chunk_type": "text",
+    "text": "## Carrier Details\n| Carrier                   | Carrier MC   | Phone          | Equipment   | Agreed Amount (USD)   |   Size (In feet) |\n|---------------------------|--------------|----------------|-------------|-----------------------|------------------|\n| SWIFT SHIFT LOGISTICS LLC | MC1685682    | (618) 629-3271 | Flatbed     | $400.00               |               48 |",
+    "search_text": "Document type: bill_of_lading\nSection: Carrier Details\nContent: ## Carrier Details\n| Carrier                   | Carrier MC   | Phone          | Equipment   | Agreed Amount (USD)   |   Size (In feet) |\n|---------------------------|--------------|----------------|-------------|-----------------------|------------------|\n| SWIFT SHIFT LOGISTICS LLC | MC1685682    | (618) 629-3271 | Flatbed     | $400.00               |               48 |",
+    "page": null,
+    "section_title": "Carrier Details",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-2",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 2,
+    "chunk_type": "text",
+    "text": "## Stops\n|   # | Stops                                       | Date/Time                   |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: ## Stops\n|   # | Stops                                       | Date/Time                   |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-3",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 3,
+    "chunk_type": "text",
+    "text": "|-----|---------------------------------------------|-----------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |-----|---------------------------------------------|-----------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-4",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 4,
+    "chunk_type": "text",
+    "text": "|   1 | Pickup                                      |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |   1 | Pickup                                      |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-5",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 5,
+    "chunk_type": "text",
+    "text": "|     | AAA Los Angeles                             | Shipping Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | AAA Los Angeles                             | Shipping Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-6",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 6,
+    "chunk_type": "text",
+    "text": "|     | International Airport (LAX), World Way, Los |                             | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | International Airport (LAX), World Way, Los |                             | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-7",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 7,
+    "chunk_type": "text",
+    "text": "|     | Angeles, CA, USA                            |                             |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | Angeles, CA, USA                            |                             |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-8",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 8,
+    "chunk_type": "text",
+    "text": "|     | PO/Container No                             | Shipping Time               | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | PO/Container No                             | Shipping Time               | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-9",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 9,
+    "chunk_type": "text",
+    "text": "|     | 112233ABC                                   | 09:00 - 17:00               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | 112233ABC                                   | 09:00 - 17:00               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-10",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 10,
+    "chunk_type": "text",
+    "text": "|     | Load Type FTL                               | Appointment 15:00           |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | Load Type FTL                               | Appointment 15:00           |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-11",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 11,
+    "chunk_type": "text",
+    "text": "|   2 | Drop                                        |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |   2 | Drop                                        |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-12",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 12,
+    "chunk_type": "text",
+    "text": "|     | xyz                                         | Delivery Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | xyz                                         | Delivery Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-13",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 13,
+    "chunk_type": "text",
+    "text": "|     | 7470 Cherry Avenue, Fontana, CA 92336,      |                             | Description                                                                                      | Description                                                                                      | Description                                                                                      | Description                                                                                      |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | 7470 Cherry Avenue, Fontana, CA 92336,      |                             | Description                                                                                      | Description                                                                                      | Description                                                                                      | Description                                                                                      |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-14",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 14,
+    "chunk_type": "text",
+    "text": "|     | PO/Container No 5678abcd                    | Delivery Time 09:00 - 17:00 | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | PO/Container No 5678abcd                    | Delivery Time 09:00 - 17:00 | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-15",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 15,
+    "chunk_type": "text",
+    "text": "|     | Load Type FTL                               | Appointment -               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: Stops\nContent: |     | Load Type FTL                               | Appointment -               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "Stops",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-16",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 16,
+    "chunk_type": "text",
+    "text": "## Rate Breakdown",
+    "search_text": "Document type: bill_of_lading\nSection: Rate Breakdown\nContent: ## Rate Breakdown",
+    "page": null,
+    "section_title": "Rate Breakdown",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-17",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 17,
+    "chunk_type": "text",
+    "text": "## Carrier Pay\nFlatbed:$ 400.00 USD\n| Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |\n|---------------|----------------------------|----------------------------|----------------------------|\n| Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |\n| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |\n| Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |\nTotal\n400.00 USD\n9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:",
+    "search_text": "Document type: bill_of_lading\nSection: Carrier Pay\nContent: ## Carrier Pay\nFlatbed:$ 400.00 USD\n| Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |\n|---------------|----------------------------|----------------------------|----------------------------|\n| Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |\n| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |\n| Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |\nTotal\n400.00 USD\n9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:",
+    "page": null,
+    "section_title": "Carrier Pay",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-18",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 18,
+    "chunk_type": "text",
+    "text": "Total\n400.00 USD\n9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391\nFax:\n916-209-6669\nAfter hour Contact:\nusdev@ultraship.ai",
+    "search_text": "Document type: bill_of_lading\nSection: Carrier Pay\nContent: Total\n400.00 USD\n9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391\nFax:\n916-209-6669\nAfter hour Contact:\nusdev@ultraship.ai",
+    "page": null,
+    "section_title": "Carrier Pay",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-19",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 19,
+    "chunk_type": "text",
+    "text": "## Standing Instructions",
+    "search_text": "Document type: bill_of_lading\nSection: Standing Instructions\nContent: ## Standing Instructions",
+    "page": null,
+    "section_title": "Standing Instructions",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-20",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 20,
+    "chunk_type": "text",
+    "text": "## Special Instructions\nAll shipments must be palletized and shrink-wrapped. Drivers should check in at the warehouse and follow site safety rule s. No weekend pickups/deliveries unless pre-approved. For reefer loads, ensure units are pre-cooled to the specified tem perature.",
+    "search_text": "Document type: bill_of_lading\nSection: Special Instructions\nContent: ## Special Instructions\nAll shipments must be palletized and shrink-wrapped. Drivers should check in at the warehouse and follow site safety rule s. No weekend pickups/deliveries unless pre-approved. For reefer loads, ensure units are pre-cooled to the specified tem perature.",
+    "page": null,
+    "section_title": "Special Instructions",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-21",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 21,
+    "chunk_type": "text",
+    "text": "## Shipper &amp; Carrier Instructions\nshipper instructions: All shipments must be palletized and shrink-wrapped. Drivers should check in at the warehouse and follow site safety rules.\ncarrier instructions: No weekend pickups/deliveries unless pre-approved. For reefer loads, ensure units are pre-cooled to the specified temperature.",
+    "search_text": "Document type: bill_of_lading\nSection: Shipper &amp; Carrier Instructions\nContent: ## Shipper &amp; Carrier Instructions\nshipper instructions: All shipments must be palletized and shrink-wrapped. Drivers should check in at the warehouse and follow site safety rules.\ncarrier instructions: No weekend pickups/deliveries unless pre-approved. For reefer loads, ensure units are pre-cooled to the specified temperature.",
+    "page": null,
+    "section_title": "Shipper &amp; Carrier Instructions",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-22",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 22,
+    "chunk_type": "text",
+    "text": "## Test RC Instructions\nThis is a placeholder for RC instructions. Please review the required steps, verify all details, and proceed accordingly. If any issues are identified, document them and report to the relevant team. These instructions are for demo purposes only.",
+    "search_text": "Document type: bill_of_lading\nSection: Test RC Instructions\nContent: ## Test RC Instructions\nThis is a placeholder for RC instructions. Please review the required steps, verify all details, and proceed accordingly. If any issues are identified, document them and report to the relevant team. These instructions are for demo purposes only.",
+    "page": null,
+    "section_title": "Test RC Instructions",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-23",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 23,
+    "chunk_type": "text",
+    "text": "## Driver Details\n| Driver Name   | Cell no.        |   Truck no. |   Trailer no. |\n|---------------|-----------------|-------------|---------------|\n| John Doe      | +1 234 567 8900 |      123456 |       0987654 |\nAccepted by\nDate\nSignature\n| Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |\n|---------------|----------------------------|----------------------------|----------------------------|\n| Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |\n| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |",
+    "search_text": "Document type: bill_of_lading\nSection: Driver Details\nContent: ## Driver Details\n| Driver Name   | Cell no.        |   Truck no. |   Trailer no. |\n|---------------|-----------------|-------------|---------------|\n| John Doe      | +1 234 567 8900 |      123456 |       0987654 |\nAccepted by\nDate\nSignature\n| Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |\n|---------------|----------------------------|----------------------------|----------------------------|\n| Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |\n| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |",
+    "page": null,
+    "section_title": "Driver Details",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-text-24",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 24,
+    "chunk_type": "text",
+    "text": "| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |\n| Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |",
+    "search_text": "Document type: bill_of_lading\nSection: Driver Details\nContent: | Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |\n| Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |",
+    "page": null,
+    "section_title": "Driver Details",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-field-0",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 25,
+    "chunk_type": "field",
+    "text": "|     | 112233ABC                                   | 09:00 - 17:00               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: |     | 112233ABC                                   | 09:00 - 17:00               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "field",
+    "field_name": "112233abc_09",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-field-1",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 26,
+    "chunk_type": "field",
+    "text": "|     | Load Type FTL                               | Appointment 15:00           |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: |     | Load Type FTL                               | Appointment 15:00           |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "field",
+    "field_name": "load_type_ftl_appointment_15",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-field-2",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 27,
+    "chunk_type": "field",
+    "text": "Flatbed:$ 400.00 USD",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: Flatbed:$ 400.00 USD",
+    "page": null,
+    "section_title": "field",
+    "field_name": "flatbed",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-field-3",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 28,
+    "chunk_type": "field",
+    "text": "shipper instructions: All shipments must be palletized and shrink-wrapped. Drivers should check in at the warehouse and follow site safety rules.",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: shipper instructions: All shipments must be palletized and shrink-wrapped. Drivers should check in at the warehouse and follow site safety rules.",
+    "page": null,
+    "section_title": "field",
+    "field_name": "shipper_instructions",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-field-4",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 29,
+    "chunk_type": "field",
+    "text": "carrier instructions: No weekend pickups/deliveries unless pre-approved. For reefer loads, ensure units are pre-cooled to the specified temperature.",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: carrier instructions: No weekend pickups/deliveries unless pre-approved. For reefer loads, ensure units are pre-cooled to the specified temperature.",
+    "page": null,
+    "section_title": "field",
+    "field_name": "carrier_instructions",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-0",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 30,
+    "chunk_type": "table",
+    "text": "| Carrier                   | Carrier MC   | Phone          | Equipment   | Agreed Amount (USD)   |   Size (In feet) |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Carrier                   | Carrier MC   | Phone          | Equipment   | Agreed Amount (USD)   |   Size (In feet) |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-1",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 31,
+    "chunk_type": "table",
+    "text": "| SWIFT SHIFT LOGISTICS LLC | MC1685682    | (618) 629-3271 | Flatbed     | $400.00               |               48 |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | SWIFT SHIFT LOGISTICS LLC | MC1685682    | (618) 629-3271 | Flatbed     | $400.00               |               48 |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-2",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 32,
+    "chunk_type": "table",
+    "text": "|   # | Stops                                       | Date/Time                   |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |   # | Stops                                       | Date/Time                   |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-3",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 33,
+    "chunk_type": "table",
+    "text": "|   1 | Pickup                                      |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |   1 | Pickup                                      |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-4",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 34,
+    "chunk_type": "table",
+    "text": "|     | AAA Los Angeles                             | Shipping Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | AAA Los Angeles                             | Shipping Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-5",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 35,
+    "chunk_type": "table",
+    "text": "|     | International Airport (LAX), World Way, Los |                             | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | International Airport (LAX), World Way, Los |                             | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- | Description Pickup from the shipper location during normal operating hours. Driver to follow on- |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-6",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 36,
+    "chunk_type": "table",
+    "text": "|     | Angeles, CA, USA                            |                             |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | Angeles, CA, USA                            |                             |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-7",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 37,
+    "chunk_type": "table",
+    "text": "|     | PO/Container No                             | Shipping Time               | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | PO/Container No                             | Shipping Time               | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     | site instructions at arrival                                                                     |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-8",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 38,
+    "chunk_type": "table",
+    "text": "|     | 112233ABC                                   | 09:00 - 17:00               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | 112233ABC                                   | 09:00 - 17:00               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-9",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 39,
+    "chunk_type": "table",
+    "text": "|     | Load Type FTL                               | Appointment 15:00           |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | Load Type FTL                               | Appointment 15:00           |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-10",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 40,
+    "chunk_type": "table",
+    "text": "|   2 | Drop                                        |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |   2 | Drop                                        |                             | S.No                                                                                             | Commodity                                                                                        | Weight                                                                                           | Quantity                                                                                         |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-11",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 41,
+    "chunk_type": "table",
+    "text": "|     | xyz                                         | Delivery Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | xyz                                         | Delivery Date 02-08-2026    | 1                                                                                                | Ceramic                                                                                          | 56000.00 lbs                                                                                     | 10000 units                                                                                      |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-12",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 42,
+    "chunk_type": "table",
+    "text": "|     | 7470 Cherry Avenue, Fontana, CA 92336,      |                             | Description                                                                                      | Description                                                                                      | Description                                                                                      | Description                                                                                      |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | 7470 Cherry Avenue, Fontana, CA 92336,      |                             | Description                                                                                      | Description                                                                                      | Description                                                                                      | Description                                                                                      |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-13",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 43,
+    "chunk_type": "table",
+    "text": "|     | PO/Container No 5678abcd                    | Delivery Time 09:00 - 17:00 | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | PO/Container No 5678abcd                    | Delivery Time 09:00 - 17:00 | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. | Delivery to the consignee location as scheduled. Driver to follow standard receiving procedures. |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-14",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 44,
+    "chunk_type": "table",
+    "text": "|     | Load Type FTL                               | Appointment -               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |     | Load Type FTL                               | Appointment -               |                                                                                                  |                                                                                                  |                                                                                                  |                                                                                                  |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-15",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 45,
+    "chunk_type": "table",
+    "text": "| Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-16",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 46,
+    "chunk_type": "table",
+    "text": "| Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-17",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 47,
+    "chunk_type": "table",
+    "text": "| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-18",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 48,
+    "chunk_type": "table",
+    "text": "| Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-19",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 49,
+    "chunk_type": "table",
+    "text": "| Driver Name   | Cell no.        |   Truck no. |   Trailer no. |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Driver Name   | Cell no.        |   Truck no. |   Trailer no. |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-20",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 50,
+    "chunk_type": "table",
+    "text": "| John Doe      | +1 234 567 8900 |      123456 |       0987654 |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | John Doe      | +1 234 567 8900 |      123456 |       0987654 |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-21",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 51,
+    "chunk_type": "table",
+    "text": "| Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Dispatcher    | Zukhruf Rukha              | Reference ID               | LD53657                    |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-22",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 52,
+    "chunk_type": "table",
+    "text": "| Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Phone         | +919884954552              | Created On                 | 02-07-2026 02:27           |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-23",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 53,
+    "chunk_type": "table",
+    "text": "| Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Shipping Date | 02-08-2026                 | Booking Date               | 02-07-2026                 |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-table-24",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 54,
+    "chunk_type": "table",
+    "text": "| Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Email         | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai | zukhruf.rukha@ultraship.ai |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/bc51d1eb-e9f2-4a0f-92bf-0027d07debe3_LD53657-Carrier-RC.pdf"
+    }
+  },
+  {
+    "chunk_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3-summary-0",
+    "document_id": "bc51d1eb-e9f2-4a0f-92bf-0027d07debe3",
+    "chunk_index": 55,
+    "chunk_type": "page_summary",
+    "text": "9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391",
+    "search_text": "Document type: bill_of_lading\nSection: page summary\nContent: 9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391",
+    "page": null,
+    "section_title": "page summary",
+    "field_name": null,
+    "metadata": {}
+  }
+]

@@ -1,0 +1,350 @@
+[
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-text-0",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 0,
+    "chunk_type": "text",
+    "text": "9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391\nFax:\n916-209-6669\nAfter hour Contact:\nusdev@ultraship.ai",
+    "search_text": "Document type: bill_of_lading\nContent: 9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391\nFax:\n916-209-6669\nAfter hour Contact:\nusdev@ultraship.ai",
+    "page": null,
+    "section_title": null,
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-text-1",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 1,
+    "chunk_type": "text",
+    "text": "## Bill of Lading\n| Load ID          | LD53657          |\n|------------------|------------------|\n| Ship Date        | 02-08-2026 09:00 |\n| Delivery Date    | 02-08-2026 09:00 |\n| PO Number Pickup | 112233ABC        |\n| Freight Charges  | Collect          |\n| COD              | Prepaid          |\n| Shipper                                                                           | Consignee                                           |\n|-----------------------------------------------------------------------------------|-----------------------------------------------------|",
+    "search_text": "Document type: bill_of_lading\nSection: Bill of Lading\nContent: ## Bill of Lading\n| Load ID          | LD53657          |\n|------------------|------------------|\n| Ship Date        | 02-08-2026 09:00 |\n| Delivery Date    | 02-08-2026 09:00 |\n| PO Number Pickup | 112233ABC        |\n| Freight Charges  | Collect          |\n| COD              | Prepaid          |\n| Shipper                                                                           | Consignee                                           |\n|-----------------------------------------------------------------------------------|-----------------------------------------------------|",
+    "page": null,
+    "section_title": "Bill of Lading",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-text-2",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 2,
+    "chunk_type": "text",
+    "text": "| 1. AAA , Los Angeles International Airport (LAX), World Way, Los Angeles, CA, USA | 1. xyz , 7470 Cherry Avenue, Fontana, CA 92336, USA |\n| 3rd Party Billing                                                                 | Transportation Company                              |\n| -                                                                                 | -                                                   |\n| # Of Units   | Description Of The Commodity   | Weight    | Type   | Class   |\n|--------------|--------------------------------|-----------|--------|---------|\n| #10000       | Ceramic                        | 56000 lbs | N/A    | N/A     |\n| Notes          | COD Value   |",
+    "search_text": "Document type: bill_of_lading\nSection: Bill of Lading\nContent: | 1. AAA , Los Angeles International Airport (LAX), World Way, Los Angeles, CA, USA | 1. xyz , 7470 Cherry Avenue, Fontana, CA 92336, USA |\n| 3rd Party Billing                                                                 | Transportation Company                              |\n| -                                                                                 | -                                                   |\n| # Of Units   | Description Of The Commodity   | Weight    | Type   | Class   |\n|--------------|--------------------------------|-----------|--------|---------|\n| #10000       | Ceramic                        | 56000 lbs | N/A    | N/A     |\n| Notes          | COD Value   |",
+    "page": null,
+    "section_title": "Bill of Lading",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-text-3",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 3,
+    "chunk_type": "text",
+    "text": "| #10000       | Ceramic                        | 56000 lbs | N/A    | N/A     |\n| Notes          | COD Value   |\n|----------------|-------------|\n| abc test notes | $64000 USD  |\n| Consignor name   | Date   | Signature   | # of Units Shipped   |\n|------------------|--------|-------------|----------------------|\n|                  | Time   |             |                      |\n| Consignee name   | Date   | Signature   | # of Units Received   |\n|------------------|--------|-------------|-----------------------|\n| Time   |\n|--------|",
+    "search_text": "Document type: bill_of_lading\nSection: Bill of Lading\nContent: | #10000       | Ceramic                        | 56000 lbs | N/A    | N/A     |\n| Notes          | COD Value   |\n|----------------|-------------|\n| abc test notes | $64000 USD  |\n| Consignor name   | Date   | Signature   | # of Units Shipped   |\n|------------------|--------|-------------|----------------------|\n|                  | Time   |             |                      |\n| Consignee name   | Date   | Signature   | # of Units Received   |\n|------------------|--------|-------------|-----------------------|\n| Time   |\n|--------|",
+    "page": null,
+    "section_title": "Bill of Lading",
+    "field_name": null,
+    "metadata": {
+      "source": null
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-field-0",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 4,
+    "chunk_type": "field",
+    "text": "| Ship Date        | 02-08-2026 09:00 |",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: | Ship Date        | 02-08-2026 09:00 |",
+    "page": null,
+    "section_title": "field",
+    "field_name": "ship_date_02_08_2026_09",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-field-1",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 5,
+    "chunk_type": "field",
+    "text": "| Delivery Date    | 02-08-2026 09:00 |",
+    "search_text": "Document type: bill_of_lading\nSection: field\nContent: | Delivery Date    | 02-08-2026 09:00 |",
+    "page": null,
+    "section_title": "field",
+    "field_name": "delivery_date_02_08_2026_09",
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-0",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 6,
+    "chunk_type": "table",
+    "text": "| Load ID          | LD53657          |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Load ID          | LD53657          |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-1",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 7,
+    "chunk_type": "table",
+    "text": "| Ship Date        | 02-08-2026 09:00 |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Ship Date        | 02-08-2026 09:00 |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-2",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 8,
+    "chunk_type": "table",
+    "text": "| Delivery Date    | 02-08-2026 09:00 |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Delivery Date    | 02-08-2026 09:00 |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-3",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 9,
+    "chunk_type": "table",
+    "text": "| PO Number Pickup | 112233ABC        |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | PO Number Pickup | 112233ABC        |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-4",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 10,
+    "chunk_type": "table",
+    "text": "| Freight Charges  | Collect          |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Freight Charges  | Collect          |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-5",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 11,
+    "chunk_type": "table",
+    "text": "| COD              | Prepaid          |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | COD              | Prepaid          |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-6",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 12,
+    "chunk_type": "table",
+    "text": "| Shipper                                                                           | Consignee                                           |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Shipper                                                                           | Consignee                                           |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-7",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 13,
+    "chunk_type": "table",
+    "text": "| 1. AAA , Los Angeles International Airport (LAX), World Way, Los Angeles, CA, USA | 1. xyz , 7470 Cherry Avenue, Fontana, CA 92336, USA |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | 1. AAA , Los Angeles International Airport (LAX), World Way, Los Angeles, CA, USA | 1. xyz , 7470 Cherry Avenue, Fontana, CA 92336, USA |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-8",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 14,
+    "chunk_type": "table",
+    "text": "| 3rd Party Billing                                                                 | Transportation Company                              |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | 3rd Party Billing                                                                 | Transportation Company                              |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-9",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 15,
+    "chunk_type": "table",
+    "text": "| -                                                                                 | -                                                   |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | -                                                                                 | -                                                   |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-10",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 16,
+    "chunk_type": "table",
+    "text": "| # Of Units   | Description Of The Commodity   | Weight    | Type   | Class   |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | # Of Units   | Description Of The Commodity   | Weight    | Type   | Class   |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-11",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 17,
+    "chunk_type": "table",
+    "text": "| #10000       | Ceramic                        | 56000 lbs | N/A    | N/A     |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | #10000       | Ceramic                        | 56000 lbs | N/A    | N/A     |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-12",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 18,
+    "chunk_type": "table",
+    "text": "| Notes          | COD Value   |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Notes          | COD Value   |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-13",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 19,
+    "chunk_type": "table",
+    "text": "| abc test notes | $64000 USD  |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | abc test notes | $64000 USD  |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-14",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 20,
+    "chunk_type": "table",
+    "text": "| Consignor name   | Date   | Signature   | # of Units Shipped   |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Consignor name   | Date   | Signature   | # of Units Shipped   |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-15",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 21,
+    "chunk_type": "table",
+    "text": "|                  | Time   |             |                      |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: |                  | Time   |             |                      |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-16",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 22,
+    "chunk_type": "table",
+    "text": "| Consignee name   | Date   | Signature   | # of Units Received   |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Consignee name   | Date   | Signature   | # of Units Received   |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-table-17",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 23,
+    "chunk_type": "table",
+    "text": "| Time   |",
+    "search_text": "Document type: bill_of_lading\nSection: table\nContent: | Time   |",
+    "page": null,
+    "section_title": "table",
+    "field_name": null,
+    "metadata": {
+      "source": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf"
+    }
+  },
+  {
+    "chunk_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f-summary-0",
+    "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+    "chunk_index": 24,
+    "chunk_type": "page_summary",
+    "text": "9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391",
+    "search_text": "Document type: bill_of_lading\nSection: page summary\nContent: 9245 Laguna Springs Dr., Suite#200, Elk Grove, CA, 95758-7991\nMailing Address:\n1250 Broadway, New York, New\nYork, 10001\nPhone:\n(844) 850-3391",
+    "page": null,
+    "section_title": "page summary",
+    "field_name": null,
+    "metadata": {}
+  }
+]

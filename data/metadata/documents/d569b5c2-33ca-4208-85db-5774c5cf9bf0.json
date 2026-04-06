@@ -1,0 +1,17 @@
+{
+  "document_id": "d569b5c2-33ca-4208-85db-5774c5cf9bf0",
+  "filename": "LD53657-Shipper-RC.pdf",
+  "content_type": "application/pdf",
+  "document_type": "bill_of_lading",
+  "storage_path": "/home/swarajbari/Projects/TMS project/data/uploads/d569b5c2-33ca-4208-85db-5774c5cf9bf0_LD53657-Shipper-RC.pdf",
+  "status": "processed",
+  "created_at": "2026-04-06T12:39:29.999886Z",
+  "chunk_count": 39,
+  "chunk_type_counts": {
+    "text": 18,
+    "field": 3,
+    "table": 17,
+    "page_summary": 1
+  },
+  "parse_strategy": "docling_markdown"
+}

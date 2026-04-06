@@ -1,0 +1,17 @@
+{
+  "document_id": "302ce74b-36c8-4ff1-a5c3-07dbf79b950f",
+  "filename": "BOL53657_billoflading.pdf",
+  "content_type": "application/pdf",
+  "document_type": "bill_of_lading",
+  "storage_path": "/home/swarajbari/Projects/TMS project/data/uploads/302ce74b-36c8-4ff1-a5c3-07dbf79b950f_BOL53657_billoflading.pdf",
+  "status": "processed",
+  "created_at": "2026-04-06T12:26:57.629866Z",
+  "chunk_count": 25,
+  "chunk_type_counts": {
+    "text": 4,
+    "field": 2,
+    "table": 18,
+    "page_summary": 1
+  },
+  "parse_strategy": "docling_markdown"
+}
