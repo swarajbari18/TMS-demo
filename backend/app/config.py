@@ -28,6 +28,7 @@ class Settings:
     local_upload_dir: Path
     local_metadata_dir: Path
     local_chroma_dir: Path
+    docling_artifacts_path: Path
     vector_backend: str
     metadata_backend: str
     storage_backend: str
@@ -53,6 +54,9 @@ def get_settings() -> Settings:
         os.getenv("LOCAL_METADATA_DIR", local_data_dir / "metadata")
     ).resolve()
     local_chroma_dir = Path(os.getenv("LOCAL_CHROMA_DIR", local_data_dir / "chroma")).resolve()
+    docling_artifacts_path = Path(
+        os.getenv("DOCLING_ARTIFACTS_PATH", local_data_dir / "docling-models")
+    ).resolve()
 
     environment = os.getenv("APP_ENV", "local").lower()
     vector_backend = os.getenv("VECTOR_BACKEND", "local" if environment == "local" else "firestore")
@@ -83,6 +87,7 @@ def get_settings() -> Settings:
         local_upload_dir=local_upload_dir,
         local_metadata_dir=local_metadata_dir,
         local_chroma_dir=local_chroma_dir,
+        docling_artifacts_path=docling_artifacts_path,
         vector_backend=vector_backend,
         metadata_backend=metadata_backend,
         storage_backend=storage_backend,
@@ -95,9 +100,7 @@ def get_settings() -> Settings:
         rerank_threshold=float(os.getenv("RERANK_THRESHOLD", "0.45")),
         use_docling=os.getenv("USE_DOCLING", "true").lower() == "true",
         gemini_chat_model=os.getenv("GEMINI_CHAT_MODEL", "gemini-2.5-flash"),
-        gemini_embedding_model=os.getenv(
-            "GEMINI_EMBEDDING_MODEL", "gemini-embedding-2-preview"
-        ),
+        gemini_embedding_model=os.getenv("GEMINI_EMBEDDING_MODEL", "models/text-embedding-004"),
         embedding_dimensions=int(os.getenv("EMBEDDING_DIMENSIONS", "768")),
     )
 
@@ -107,3 +110,4 @@ def ensure_local_directories(settings: Settings) -> None:
     settings.local_upload_dir.mkdir(parents=True, exist_ok=True)
     settings.local_metadata_dir.mkdir(parents=True, exist_ok=True)
     settings.local_chroma_dir.mkdir(parents=True, exist_ok=True)
+    settings.docling_artifacts_path.mkdir(parents=True, exist_ok=True)

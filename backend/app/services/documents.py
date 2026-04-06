@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import logging
 from collections import Counter
 from datetime import datetime, timezone
 
@@ -12,6 +13,8 @@ from app.services.domain import detect_document_type
 from app.services.loaders import DocumentLoaderService
 from app.services.storage import StorageService
 from app.services.vector_store import VectorStoreAdapter
+
+logger = logging.getLogger(__name__)
 
 
 class DocumentService:
@@ -31,7 +34,14 @@ class DocumentService:
 
     async def ingest_upload(self, upload_file) -> UploadResponse:
         stored_upload = await self.storage_service.save_upload(upload_file)
+        logger.info("Stored upload %s at %s", stored_upload.document_id, stored_upload.storage_path)
         loaded_bundle = self.loader_service.load(stored_upload.local_path)
+        logger.info(
+            "Loaded %s documents for %s using %s",
+            len(loaded_bundle.documents),
+            stored_upload.document_id,
+            loaded_bundle.strategy,
+        )
         sample_text = "\n".join(doc.page_content for doc in loaded_bundle.documents[:2])[:3000]
         document_type = detect_document_type(stored_upload.original_filename, sample_text)
         chunks = self.chunking_service.chunk_documents(
@@ -40,10 +50,19 @@ class DocumentService:
             document_type=document_type,
             parse_strategy=loaded_bundle.strategy,
         )
+        logger.info(
+            "Chunked document %s into %s chunks as %s",
+            stored_upload.document_id,
+            len(chunks),
+            document_type,
+        )
 
         langchain_documents = [self._chunk_to_document(chunk) for chunk in chunks]
+        logger.info("Writing %s chunks to vector store for %s", len(langchain_documents), stored_upload.document_id)
         self.vector_store.add_documents(langchain_documents, ids=[chunk.chunk_id for chunk in chunks])
+        logger.info("Saved vector store chunks for %s", stored_upload.document_id)
         self.metadata_store.save_chunks(stored_upload.document_id, chunks)
+        logger.info("Saved metadata chunks for %s", stored_upload.document_id)
 
         chunk_counts = Counter(chunk.chunk_type for chunk in chunks)
         record = DocumentRecord(
@@ -59,6 +78,7 @@ class DocumentService:
             parse_strategy=loaded_bundle.strategy,
         )
         self.metadata_store.save_document(record)
+        logger.info("Saved document record for %s", stored_upload.document_id)
         return UploadResponse(
             document_id=record.document_id,
             filename=record.filename,

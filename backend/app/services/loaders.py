@@ -1,9 +1,14 @@
 from __future__ import annotations
 
+import logging
 from dataclasses import dataclass
 from pathlib import Path
 
 from langchain_core.documents import Document
+
+from app.config import Settings
+
+logger = logging.getLogger(__name__)
 
 
 @dataclass
@@ -13,7 +18,8 @@ class LoadedDocumentBundle:
 
 
 class DocumentLoaderService:
-    def __init__(self, use_docling: bool = True) -> None:
+    def __init__(self, settings: Settings, use_docling: bool = True) -> None:
+        self.settings = settings
         self.use_docling = use_docling
 
     def load(self, file_path: Path) -> LoadedDocumentBundle:
@@ -30,14 +36,32 @@ class DocumentLoaderService:
         if self.use_docling:
             try:
                 from langchain_docling.loader import DoclingLoader, ExportType
+                from docling.datamodel.base_models import InputFormat
+                from docling.datamodel.pipeline_options import (
+                    PdfPipelineOptions,
+                    TesseractCliOcrOptions,
+                )
+                from docling.document_converter import DocumentConverter, PdfFormatOption
+
+                pipeline_options = PdfPipelineOptions(
+                    artifacts_path=str(self.settings.docling_artifacts_path)
+                )
+                pipeline_options.do_ocr = True
+                pipeline_options.ocr_options = TesseractCliOcrOptions()
+                converter = DocumentConverter(
+                    format_options={
+                        InputFormat.PDF: PdfFormatOption(pipeline_options=pipeline_options)
+                    }
+                )
 
                 loader = DoclingLoader(
                     file_path=str(file_path),
                     export_type=ExportType.MARKDOWN,
+                    converter=converter,
                 )
                 return LoadedDocumentBundle(documents=loader.load(), strategy="docling_markdown")
-            except Exception:
-                pass
+            except Exception as exc:
+                logger.warning("Docling PDF load failed, falling back to PyPDFLoader: %s", exc)
 
         from langchain_community.document_loaders import PyPDFLoader
 
@@ -48,14 +72,17 @@ class DocumentLoaderService:
         if self.use_docling:
             try:
                 from langchain_docling.loader import DoclingLoader, ExportType
+                from docling.document_converter import DocumentConverter
 
+                converter = DocumentConverter()
                 loader = DoclingLoader(
                     file_path=str(file_path),
                     export_type=ExportType.MARKDOWN,
+                    converter=converter,
                 )
                 return LoadedDocumentBundle(documents=loader.load(), strategy="docling_markdown")
-            except Exception:
-                pass
+            except Exception as exc:
+                logger.warning("Docling DOCX load failed, falling back to Docx2txtLoader: %s", exc)
 
         from langchain_community.document_loaders import Docx2txtLoader
 

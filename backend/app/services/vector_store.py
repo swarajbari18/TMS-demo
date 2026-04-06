@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import inspect
 from abc import ABC, abstractmethod
 from typing import Any
 
@@ -59,10 +60,38 @@ class LocalChromaAdapter(VectorStoreAdapter):
 
 class FirestoreAdapter(VectorStoreAdapter):
     def __init__(self, settings: Settings, embedding_function: Any) -> None:
-        self.vector_store = FirestoreVectorStore(
-            collection=settings.firestore_vector_collection,
-            embedding=embedding_function,
-        )
+        init_signature = inspect.signature(FirestoreVectorStore.__init__)
+        init_params = init_signature.parameters
+
+        kwargs: dict[str, Any] = {
+            "collection": settings.firestore_vector_collection,
+        }
+
+        if "embedding" in init_params:
+            kwargs["embedding"] = embedding_function
+        elif "embeddings" in init_params:
+            kwargs["embeddings"] = embedding_function
+        elif "embedding_service" in init_params:
+            kwargs["embedding_service"] = embedding_function
+        else:
+            raise TypeError(
+                "Unsupported FirestoreVectorStore constructor signature; no embedding parameter found."
+            )
+
+        self.vector_store = FirestoreVectorStore(**kwargs)
+
+    @staticmethod
+    def _normalize_document(doc: Document) -> Document:
+        metadata = dict(doc.metadata or {})
+        nested_metadata = metadata.pop("metadata", None)
+        if isinstance(nested_metadata, dict):
+            metadata = {**nested_metadata, **metadata}
+
+        doc_id = getattr(doc, "id", None)
+        if metadata.get("chunk_id") is None and doc_id is not None:
+            metadata["chunk_id"] = str(doc_id)
+
+        return Document(page_content=doc.page_content, metadata=metadata)
 
     def add_documents(self, documents: list[Document], ids: list[str]) -> None:
         self.vector_store.add_documents(documents=documents, ids=ids)
@@ -75,15 +104,16 @@ class FirestoreAdapter(VectorStoreAdapter):
             k=k,
             filters=FieldFilter("metadata.document_id", "==", document_id),
         )
-        return [(doc, None) for doc in docs]
+        return [(self._normalize_document(doc), None) for doc in docs]
 
     def mmr_search(self, query: str, document_id: str, k: int, fetch_k: int) -> list[Document]:
-        return self.vector_store.max_marginal_relevance_search(
+        docs = self.vector_store.max_marginal_relevance_search(
             query,
             k=k,
             fetch_k=fetch_k,
             filters=FieldFilter("metadata.document_id", "==", document_id),
         )
+        return [self._normalize_document(doc) for doc in docs]
 
 
 def create_vector_store(settings: Settings, embedding_function: Any) -> VectorStoreAdapter:

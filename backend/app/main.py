@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import logging
 from dataclasses import dataclass
 from functools import lru_cache
 
@@ -26,6 +27,8 @@ from app.services.retrieval import RetrievalService
 from app.services.storage import StorageService
 from app.services.vector_store import create_vector_store
 
+logger = logging.getLogger(__name__)
+
 
 settings = get_settings()
 ensure_local_directories(settings)
@@ -46,7 +49,7 @@ def get_container() -> ServiceContainer:
     metadata_store = create_metadata_store(settings)
     vector_store = create_vector_store(settings, llm_service.embeddings)
     storage_service = StorageService(settings)
-    loader_service = DocumentLoaderService(use_docling=settings.use_docling)
+    loader_service = DocumentLoaderService(settings=settings, use_docling=settings.use_docling)
     chunking_service = ChunkingService(
         chunk_size=settings.chunk_size,
         chunk_overlap=settings.chunk_overlap,
@@ -106,6 +109,7 @@ async def upload_document(file: UploadFile = File(...)) -> UploadResponse:
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except Exception as exc:  # pragma: no cover - integration failure path
+        logger.exception("Upload failed")
         raise HTTPException(status_code=500, detail=f"Upload failed: {exc}") from exc
 
 
@@ -118,6 +122,7 @@ def ask_document(request: AskRequest) -> AskResponse:
     try:
         return container.ask_workflow.invoke(request.document_id, request.question)
     except Exception as exc:  # pragma: no cover - integration failure path
+        logger.exception("Ask failed")
         raise HTTPException(status_code=500, detail=f"Ask failed: {exc}") from exc
 
 
@@ -130,4 +135,5 @@ def extract_document(request: ExtractRequest) -> ShipmentExtraction:
     try:
         return container.extraction_service.extract(request.document_id)
     except Exception as exc:  # pragma: no cover - integration failure path
+        logger.exception("Extraction failed")
         raise HTTPException(status_code=500, detail=f"Extraction failed: {exc}") from exc
